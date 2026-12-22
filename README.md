@@ -113,6 +113,12 @@ npm run dev
 - [ ] Repositories backed by Supabase
 - [ ] Tests for risk strategies and order states
 
+## Contributing
+
+1. Create a branch from `main` (for example `feat/risk-tests`).
+2. Make your change and run `npm run lint`.
+3. Open a pull request describing what changed and why. Credit anyone who helped with a `Co-authored-by:` line in the commit message.
+
 ---
 
 <div align="center">
